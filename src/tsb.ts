@@ -381,9 +381,6 @@ export async function resolveAssociatedDocuments(
   }
 
   dataStore.files[nhtsaID] = [];
-  if (isRecallID(nhtsaID)) {
-    dataStore.filesCheckedAt[nhtsaID] = new Date().toISOString();
-  }
 
   const mcs = data.results.flatMap((r) =>
     (r.manufacturerCommunications ?? [])
@@ -423,6 +420,11 @@ export async function resolveAssociatedDocuments(
   dataStore.files[nhtsaID].push(
     ...recalls.map((a) => ({ fileName: a.fileName, url: a.url })),
   );
+  // Recalls with no files are fetched on every run anyway, so recording the
+  // check time for them would only churn the shared state.
+  if (isRecallID(nhtsaID) && dataStore.files[nhtsaID].length > 0) {
+    dataStore.filesCheckedAt[nhtsaID] = new Date().toISOString();
+  }
   return dataStore.files[nhtsaID];
 }
 

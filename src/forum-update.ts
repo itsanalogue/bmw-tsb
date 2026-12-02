@@ -464,6 +464,18 @@ async function getBimmerpostAuthCookie(postUrl: string) {
     text: loginPageText,
   } = loginPage;
 
+  if (
+    !anonCsrfCookie &&
+    loginPageRes.status === 403 &&
+    loginPageText.trim() === 'Access Denied'
+  ) {
+    // The site refuses the request outright instead of serving the altcha
+    // challenge, so there is nothing to solve.
+    throw new Error(
+      `Forum blocked the request to ${loginUrl} (403 Access Denied, no verification challenge). The site is refusing this client or network; check that a browser in a private window on the same network can load the page.`,
+    );
+  }
+
   if (!anonCsrfCookie) {
     const loginPageFilePath = getOutputPath('login.html');
     await fs.promises.writeFile(loginPageFilePath, loginPageText);

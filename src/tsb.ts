@@ -235,6 +235,40 @@ const TSB_SOURCES: TsbDataStore['sources'][0][] = [
   },
 ];
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * How often to re-fetch a recall's documents, by time since the recall was
+ * reported. NHTSA keeps adding remedy instruction revisions for months or
+ * years, but most arrive in the first year. Recalls older than the last tier
+ * are no longer re-checked.
+ */
+const RECALL_FILES_CHECK_SCHEDULE = [
+  { maxAgeDays: 365, intervalDays: 7 },
+  { maxAgeDays: 730, intervalDays: 30 },
+] as const;
+
+/** NHTSA recall campaign numbers look like 24V104000 (vehicle, equipment, child seat or tire). */
+export const isRecallID = (nhtsaID: string) =>
+  /^\d{2}[VECT]\d{6}$/.test(nhtsaID);
+
+/** Whether a recall's documents are due to be fetched again. */
+export function isRecallFilesCheckDue(
+  reportDate: string,
+  lastCheckedAt: string | undefined,
+  now = new Date(),
+): boolean {
+  // Every recall is checked at least once, so files stored before this
+  // schedule existed get refreshed to the latest revisions.
+  const lastChecked = lastCheckedAt ? Date.parse(lastCheckedAt) : NaN;
+  if (Number.isNaN(lastChecked)) return true;
+  const reported = parseTsbDate(reportDate)?.getTime() ?? now.getTime();
+  const ageDays = (now.getTime() - reported) / DAY_MS;
+  const tier = RECALL_FILES_CHECK_SCHEDULE.find((s) => ageDays < s.maxAgeDays);
+  if (!tier) return false;
+  return now.getTime() - lastChecked >= tier.intervalDays * DAY_MS;
+}
+
 export function parseTsbDate(
   input: string | undefined | null,
 ): Date | undefined {
@@ -288,6 +322,7 @@ export async function resolveAssociatedDocuments(
           fileName: string;
           url: string;
           summary: string;
+          loadDate: string;
         }[];
       }[];
       manufacturerCommunications?: {
@@ -346,6 +381,9 @@ export async function resolveAssociatedDocuments(
   }
 
   dataStore.files[nhtsaID] = [];
+  if (isRecallID(nhtsaID)) {
+    dataStore.filesCheckedAt[nhtsaID] = new Date().toISOString();
+  }
 
   const mcs = data.results.flatMap((r) =>
     (r.manufacturerCommunications ?? [])
@@ -362,11 +400,25 @@ export async function resolveAssociatedDocuments(
   const recalls = data.results.flatMap((r) =>
     (r.recalls ?? [])
       .filter((c) => c.nhtsaCampaignNumber === nhtsaID)
-      .flatMap((c) =>
-        c.associatedDocuments.filter((d) =>
-          d.summary.startsWith('Remedy Instructions and TSB'),
-        ),
-      ),
+      .flatMap((c) => {
+        const remedy = c.associatedDocuments.filter((d) =>
+          d.fileName.startsWith('RCRIT-'),
+        );
+        const docs =
+          remedy.length > 0
+            ? remedy
+            : c.associatedDocuments.filter((d) =>
+                d.fileName.startsWith('RCMN-'),
+              );
+        // Later uploads are newer revisions of the same bulletin. NHTSA often
+        // uploads several revisions in one batch with an identical loadDate and
+        // no reliable ordering, so keep every file from the newest batch.
+        const newest = docs.reduce(
+          (max, d) => (d.loadDate > max ? d.loadDate : max),
+          '',
+        );
+        return docs.filter((d) => d.loadDate === newest);
+      }),
   );
   dataStore.files[nhtsaID].push(
     ...recalls.map((a) => ({ fileName: a.fileName, url: a.url })),
@@ -732,7 +784,13 @@ export async function getTsbs(
     }
 
     const fetchDetails =
-      (combinedTsb.newData || combinedTsb.files.length === 0) &&
+      (combinedTsb.newData ||
+        combinedTsb.files.length === 0 ||
+        (isRecallID(latest.nhtsaID) &&
+          isRecallFilesCheckDue(
+            latest.nhtsaDate,
+            dataStore.filesCheckedAt[latest.nhtsaID],
+          ))) &&
       (isForumMatch(combinedTsb.models, getDetailsForModels) ||
         latest.manufacturerDate.localeCompare(fetchOtherCutoff) > 0);
 

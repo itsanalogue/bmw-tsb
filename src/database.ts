@@ -14,17 +14,20 @@ export interface TsbDataStore {
   };
   files: { [key: string]: { fileName: string; url: string }[] };
   tsbDates: { [id: string]: string };
+  /** When each recall's associated documents were last fetched (ISO date). */
+  filesCheckedAt: { [nhtsaID: string]: string };
   forumPostHashes: { [postId: string]: string };
 }
 
 /** State shared between all runners via the `state` git branch. */
 export type SharedDataStore = Pick<
   TsbDataStore,
-  'files' | 'tsbDates' | 'forumPostHashes'
+  'files' | 'tsbDates' | 'filesCheckedAt' | 'forumPostHashes'
 >;
 export const SHARED_SECTIONS = [
   'files',
   'tsbDates',
+  'filesCheckedAt',
   'forumPostHashes',
 ] as const satisfies readonly (keyof SharedDataStore)[];
 
@@ -79,6 +82,7 @@ export const readSharedStore = (): SharedDataStore => {
   const shared: SharedDataStore = {
     files: store?.files ?? {},
     tsbDates: normalizeTsbDates(store?.tsbDates ?? {}),
+    filesCheckedAt: store?.filesCheckedAt ?? {},
     forumPostHashes: store?.forumPostHashes ?? {},
   };
   if (
@@ -106,6 +110,7 @@ export const snapshotSharedStore = (
   structuredClone({
     files: dataStore.files,
     tsbDates: dataStore.tsbDates,
+    filesCheckedAt: dataStore.filesCheckedAt,
     forumPostHashes: dataStore.forumPostHashes,
   });
 

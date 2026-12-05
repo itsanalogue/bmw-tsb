@@ -8304,6 +8304,24 @@
         "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040191-0001.pdf"
       }
     ],
+    "11040816": [
+      {
+        "fileName": "MC-11040816-0001.pdf",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040816-0001.pdf"
+      }
+    ],
+    "11040818": [
+      {
+        "fileName": "MC-11040818-0001.pdf",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040818-0001.pdf"
+      }
+    ],
+    "11040821": [
+      {
+        "fileName": "MC-11040821-0001.pdf",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040821-0001.pdf"
+      }
+    ],
     "17V719000": [
       {
         "fileName": "RCRIT-17V719-7673.pdf",
@@ -10309,7 +10327,9 @@
     "B240324": "20241114",
     "B240423": "20230928",
     "B260125": "20250306",
+    "B260326": "20261125",
     "B260422": "20230301",
+    "B260426": "20261125",
     "B270122": "20220301",
     "B270220": "20250606",
     "B280123": "20250321",
@@ -10625,6 +10645,7 @@
     "B520722": "20221001",
     "B520723": "20230601",
     "B520725": "20260604",
+    "B520726": "20261110",
     "B520820": "20201001",
     "B520822": "20231018",
     "B520825": "20250617",
@@ -11871,21 +11892,21 @@
     "BMW-G05/NEW.txt": "21ead62d1d57abddf06817473c768b432c08325b",
     "BMW-G05/RECENT.html": "6fa8f2f3af61160cbd93ebca5a491d4cc379ccab",
     "BMW-G05/RECENT.txt": "126f17fd575b3d0034ba8d2df16d064454e3dd17",
-    "BMW-G07/NEW.html": "05aa8e4c0de5c45e627344bda76ec8f0de89fc60",
+    "BMW-G07/NEW.html": "efa89d776ac9728c7313c87b1e69bbe675ce12f8",
     "BMW-G07/NEW.txt": "cf5f1ea46973c0755f531c0eb9afdb7b4a4d5666",
-    "BMW-G07/RECENT.html": "0081dd3b441a1f3f48886edd0368680aa11a1af5",
+    "BMW-G07/RECENT.html": "0f6b59d80cb4c0d05b887d02f999da5a01790f40",
     "BMW-G07/RECENT.txt": "bb906eaeb5805c437cfd2e97efe510b95c2daee1",
-    "BMW-G20/NEW.html": "7f48043f239c6a7813c0f5f4db051e97a087d093",
+    "BMW-G20/NEW.html": "310d46c38924605553aaf8c295b9c6ace921077f",
     "BMW-G20/NEW.txt": "0f88050e7ce743bdeb9cac5a658a2aaa87cba9d6",
-    "BMW-G20/RECENT.html": "48f0fbf0206b307476823b1f8489efe353483194",
+    "BMW-G20/RECENT.html": "8b8ff644f3df1c518f0e5fd27a92af48d41632b5",
     "BMW-G20/RECENT.txt": "58fd659a10b3a9b53259d385b3809f1c8f0e4574",
     "BMW-G26/NEW.html": "2621f4466fe3d95aa09f4ee3ae338f6df30df9dd",
     "BMW-G26/NEW.txt": "22934d3bd5ac61efd6e55ac43e12baed3bdbf2ff",
     "BMW-G26/RECENT.html": "dc80e13042693a8c000fea31b6f148f9155f0a96",
     "BMW-G26/RECENT.txt": "0dcff23d820cfa19997f6ad820b3d743faaedabe",
-    "BMW-G42/NEW.html": "7e2c7488eb2acdf430e59c2c105a0962c7df5a11",
+    "BMW-G42/NEW.html": "39b0175115825a0c8e67640cd937c04e52f3807c",
     "BMW-G42/NEW.txt": "8de560989beb8ca2a1176346049ecd3496a36961",
-    "BMW-G42/RECENT.html": "a7a36a049695ed457353be820b02d85899ff76b5",
+    "BMW-G42/RECENT.html": "f23213e0f21f6836e56c86d88256750d08f053af",
     "BMW-G42/RECENT.txt": "7bf0a10f9cdfb694d8a0660a17d566a8f6a9febb",
     "BMW-G45/NEW.html": "feb45e16e20e2ae5df0e6ac2a5f9d84d3a6d3e39",
     "BMW-G45/NEW.txt": "6cf31dada428c6dab51bbdee023685f55a19ea1d",
@@ -11897,15 +11918,16 @@
     "BMW-G60/RECENT.txt": "1611820df2054bdfeecbce0da972583c117cc480",
     "BMW-G65/NEW.html": "294faf6fe2c3e36a1cbb20b2863f102a3861d5de",
     "BMW-G65/RECENT.html": "6196b8c82e2212e77f866f28129e5fb4e6cb353b",
-    "BMW-G70/NEW.html": "8340766f2f6e41afff8387f1fcdb8adb0d2bd657",
+    "BMW-G70/NEW.html": "e2a1f7fe0b12617fbd7f77a2e92bfae537657ec9",
     "BMW-G70/NEW.txt": "ac242a725578ea33aca74bf5d593244b191c67ad",
-    "BMW-G70/RECENT.html": "7b5b6f437b95afef3bdc25c2ac180f5d17b42f6e",
+    "BMW-G70/RECENT.html": "3337ac6e10540080e79c0418573be4ac040e2472",
     "BMW-G70/RECENT.txt": "4c7993e5edce87b458f9f7c173e5f25d4d086172",
     "BMW-G80/NEW.txt": "c728301d9cf2dbe1dc2c47bebbc3f263c632c425",
     "BMW-G80/RECENT.html": "dff51b12ab8b829158b81bf21d0e58ff6ea1901f",
     "BMW-G80/RECENT.txt": "a8486705f95ab9260d28a32c128e0ea1a19f19cb",
+    "BMW-G87/NEW.html": "ff114338075f222af08ab6db23b62e30148068ba",
     "BMW-G87/NEW.txt": "86f61bc201654841ed9177011217243e31f4a2b9",
-    "BMW-G87/RECENT.html": "03782129e5c97c637039ea73b7f46c3feac45a3c",
+    "BMW-G87/RECENT.html": "e8d0a78f7bb87bd1d1e69195917ad2e5314317a8",
     "BMW-G87/RECENT.txt": "da03d971e5ed79aad1190bb00187d86408a370e2",
     "BMW-G90/NEW.html": "bcb84b0b909241db57e2cfa26b196e86270369b6",
     "BMW-G90/NEW.txt": "e7c248b7372dac1d914af64c548689c33d2a216a",
@@ -11935,9 +11957,9 @@
     "BMW-U11/NEW.txt": "720ba80dad0a28d18276d848fb0d03a553e35831",
     "BMW-U11/RECENT.html": "3a2fd98303ebea79f353300e038a90de9c669e7e",
     "BMW-U11/RECENT.txt": "0b9864af9aa24a413c3ea4a878760fd518fbf103",
-    "BMW/ALL.html": "b14ae93d03f53ae4dcd898e118f3f990a697c0c9",
+    "BMW/ALL.html": "1eb72dd5ff65ec3588f90e2f9c0d5222168d9445",
     "BMW/ALL.txt": "c924f156adeb9723a5e4a670d404eac470e55521",
-    "BMW/NEW.html": "dbc01cf442a4fb70e54daf15b3aac8ce3fa1b902",
+    "BMW/NEW.html": "74b9bdf86e5421801d17918e064111744c3a2da7",
     "BMW/NEW.txt": "7d78edce25967e4eb3faa179793062f9e5525a46"
   }
 }

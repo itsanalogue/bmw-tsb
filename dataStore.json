@@ -8322,6 +8322,12 @@
         "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040821-0001.pdf"
       }
     ],
+    "11040894": [
+      {
+        "fileName": "MC-11040894-0001.pdf",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2026/MC-11040894-0001.pdf"
+      }
+    ],
     "17V719000": [
       {
         "fileName": "RCRIT-17V719-7673.pdf",
@@ -11229,6 +11235,7 @@
     "B841222": "20221201",
     "B841422": "20230301",
     "BC32-0523-0631": "20230505",
+    "BMW-RELEASENOTES11_26": "20261126",
     "C3202220001": "20220401",
     "C3202230611": "20230208",
     "C3202230612": "20230209",
@@ -11896,9 +11903,9 @@
     "BMW-G07/NEW.txt": "cf5f1ea46973c0755f531c0eb9afdb7b4a4d5666",
     "BMW-G07/RECENT.html": "0f6b59d80cb4c0d05b887d02f999da5a01790f40",
     "BMW-G07/RECENT.txt": "bb906eaeb5805c437cfd2e97efe510b95c2daee1",
-    "BMW-G20/NEW.html": "310d46c38924605553aaf8c295b9c6ace921077f",
+    "BMW-G20/NEW.html": "26094da211a711a4f95114cbe0addf072bee9e8c",
     "BMW-G20/NEW.txt": "0f88050e7ce743bdeb9cac5a658a2aaa87cba9d6",
-    "BMW-G20/RECENT.html": "8b8ff644f3df1c518f0e5fd27a92af48d41632b5",
+    "BMW-G20/RECENT.html": "664298fcd067990c156b17050b641bdcf23e46b8",
     "BMW-G20/RECENT.txt": "58fd659a10b3a9b53259d385b3809f1c8f0e4574",
     "BMW-G26/NEW.html": "2621f4466fe3d95aa09f4ee3ae338f6df30df9dd",
     "BMW-G26/NEW.txt": "22934d3bd5ac61efd6e55ac43e12baed3bdbf2ff",
@@ -11957,9 +11964,9 @@
     "BMW-U11/NEW.txt": "720ba80dad0a28d18276d848fb0d03a553e35831",
     "BMW-U11/RECENT.html": "3a2fd98303ebea79f353300e038a90de9c669e7e",
     "BMW-U11/RECENT.txt": "0b9864af9aa24a413c3ea4a878760fd518fbf103",
-    "BMW/ALL.html": "1eb72dd5ff65ec3588f90e2f9c0d5222168d9445",
+    "BMW/ALL.html": "ed6df94657c46d59d35d731c208c2b03c797f349",
     "BMW/ALL.txt": "c924f156adeb9723a5e4a670d404eac470e55521",
-    "BMW/NEW.html": "74b9bdf86e5421801d17918e064111744c3a2da7",
+    "BMW/NEW.html": "26094da211a711a4f95114cbe0addf072bee9e8c",
     "BMW/NEW.txt": "7d78edce25967e4eb3faa179793062f9e5525a46"
   }
 }

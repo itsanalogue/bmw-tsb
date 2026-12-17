@@ -9290,8 +9290,8 @@
     ],
     "26V438000": [
       {
-        "fileName": "RCRIT-26V438-0124.pdf",
-        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCRIT-26V438-0124.pdf"
+        "fileName": "RCRIT-26V438-7868.pdf",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCRIT-26V438-7868.pdf"
       }
     ],
     "26V441000": [],
@@ -9330,8 +9330,8 @@
     ],
     "26V775000": [
       {
-        "fileName": "RCMN-26V775-1824.pdf",
-        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCMN-26V775-1824.pdf"
+        "fileName": "RCRIT-26V775-1323.pdf",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCRIT-26V775-1323.pdf"
       }
     ],
     "26V808000": [
@@ -11890,16 +11890,17 @@
     "25V717000": "2026-12-02T15:13:02.918Z",
     "25V837000": "2026-12-02T15:13:03.022Z",
     "25V857000": "2026-12-10T03:38:22.716Z",
-    "25V906000": "2026-12-10T03:38:22.877Z",
-    "26V056000": "2026-12-10T03:38:23.922Z",
-    "26V096000": "2026-12-10T03:38:24.018Z",
-    "26V422000": "2026-12-10T03:38:23.628Z",
-    "26V524000": "2026-12-10T03:38:23.278Z",
-    "26V525000": "2026-12-10T03:38:23.822Z",
-    "26V731000": "2026-12-10T03:38:24.108Z",
-    "26V733000": "2026-12-10T03:38:23.378Z",
-    "26V757000": "2026-12-10T03:38:23.529Z",
-    "26V775000": "2026-12-10T03:38:23.720Z",
+    "25V906000": "2026-12-17T18:02:45.963Z",
+    "26V056000": "2026-12-17T18:02:47.016Z",
+    "26V096000": "2026-12-17T18:02:47.153Z",
+    "26V422000": "2026-12-17T18:02:46.318Z",
+    "26V438000": "2026-12-17T18:02:47.320Z",
+    "26V524000": "2026-12-17T18:02:46.409Z",
+    "26V525000": "2026-12-17T18:02:47.420Z",
+    "26V731000": "2026-12-17T18:02:46.878Z",
+    "26V733000": "2026-12-17T18:02:46.505Z",
+    "26V757000": "2026-12-17T18:02:46.643Z",
+    "26V775000": "2026-12-17T18:02:46.754Z",
     "26V808000": "2026-12-15T10:18:17.407Z"
   },
   "forumPostHashes": {
@@ -11913,7 +11914,7 @@
     "BMW-G07/RECENT.txt": "bb906eaeb5805c437cfd2e97efe510b95c2daee1",
     "BMW-G20/NEW.html": "26094da211a711a4f95114cbe0addf072bee9e8c",
     "BMW-G20/NEW.txt": "0f88050e7ce743bdeb9cac5a658a2aaa87cba9d6",
-    "BMW-G20/RECENT.html": "4db80ba396410e37e2307ba9a37f5f063f5ba75e",
+    "BMW-G20/RECENT.html": "69605d117e5245436dd0cc55d31bd0c5b7d33778",
     "BMW-G20/RECENT.txt": "58fd659a10b3a9b53259d385b3809f1c8f0e4574",
     "BMW-G26/NEW.html": "2621f4466fe3d95aa09f4ee3ae338f6df30df9dd",
     "BMW-G26/NEW.txt": "22934d3bd5ac61efd6e55ac43e12baed3bdbf2ff",
@@ -11921,7 +11922,7 @@
     "BMW-G26/RECENT.txt": "0dcff23d820cfa19997f6ad820b3d743faaedabe",
     "BMW-G42/NEW.html": "39b0175115825a0c8e67640cd937c04e52f3807c",
     "BMW-G42/NEW.txt": "8de560989beb8ca2a1176346049ecd3496a36961",
-    "BMW-G42/RECENT.html": "f23213e0f21f6836e56c86d88256750d08f053af",
+    "BMW-G42/RECENT.html": "980b66d0283ce704b97ddf4f492882c6a13a0190",
     "BMW-G42/RECENT.txt": "7bf0a10f9cdfb694d8a0660a17d566a8f6a9febb",
     "BMW-G45/NEW.html": "feb45e16e20e2ae5df0e6ac2a5f9d84d3a6d3e39",
     "BMW-G45/NEW.txt": "6cf31dada428c6dab51bbdee023685f55a19ea1d",
@@ -11938,7 +11939,7 @@
     "BMW-G70/RECENT.html": "3337ac6e10540080e79c0418573be4ac040e2472",
     "BMW-G70/RECENT.txt": "4c7993e5edce87b458f9f7c173e5f25d4d086172",
     "BMW-G80/NEW.txt": "c728301d9cf2dbe1dc2c47bebbc3f263c632c425",
-    "BMW-G80/RECENT.html": "4146e852d1f3cfd2f64c2130d9971d2af23ca298",
+    "BMW-G80/RECENT.html": "d25943c050847d9e74f788952f09270b4aebb769",
     "BMW-G80/RECENT.txt": "a8486705f95ab9260d28a32c128e0ea1a19f19cb",
     "BMW-G87/NEW.html": "ff114338075f222af08ab6db23b62e30148068ba",
     "BMW-G87/NEW.txt": "86f61bc201654841ed9177011217243e31f4a2b9",
@@ -11972,7 +11973,7 @@
     "BMW-U11/NEW.txt": "720ba80dad0a28d18276d848fb0d03a553e35831",
     "BMW-U11/RECENT.html": "3a2fd98303ebea79f353300e038a90de9c669e7e",
     "BMW-U11/RECENT.txt": "0b9864af9aa24a413c3ea4a878760fd518fbf103",
-    "BMW/ALL.html": "df7d7e2936f1c2413289c667ec2da196e591e243",
+    "BMW/ALL.html": "6f720aa72547c70c9e7fcbde33310b58aad402d9",
     "BMW/ALL.txt": "c924f156adeb9723a5e4a670d404eac470e55521",
     "BMW/NEW.html": "1d26ad63c1c16f350c665351dae4677197732c04",
     "BMW/NEW.txt": "7d78edce25967e4eb3faa179793062f9e5525a46"

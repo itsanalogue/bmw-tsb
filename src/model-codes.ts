@@ -420,6 +420,7 @@ export const MODEL_CODE_MAP = new Map<string, ModelDefinition>([
     {
       models: new Map([
         ['C 400', { startYear: 2020 }],
+        ['CE 02', { startYear: 2020 }],
         ['F 800', { startYear: 2020 }],
         ['F 900', { startYear: 2020 }],
         ['G 310', { startYear: 2020 }],
